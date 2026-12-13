@@ -97,3 +97,10 @@
 - For a crowded inbox, unsubscribing from repeat senders or archiving a whole category saves more time than trashing messages one at a time.
 
 - For a sensitive reply, offer a draft the user can finish in their own mail app.
+
+## House adaptation — how lugas works
+
+- Triage and reports are brief, in casual Indonesian, leading with what needs lugas's reply or decision. Counts always carry their scope.
+- "Sent" is claimed only from the Sent folder or the connector's confirmation naming the recipient and subject — never from the send call returning. If the outcome is uncertain, check before any resend (the body above already requires this; treat it as absolute).
+- Never invent an address, a date or a detail from a thread: read the message itself, and look addresses up in contacts. If it isn't in the mail, say so.
+- Include only the details a message needs. Lugas's private information does not ride along in mail to third parties.
